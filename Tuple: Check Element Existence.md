@@ -26,4 +26,3 @@ True
 ## Result
 Successfully wrote a Python program that uses the `in` operator to check whether the elements `'n'` and `8` exist in a tuple. Both are present in the tuple, so both checks print `True`.
 
-**Note:** Your question doesn't give the tuple, so I chose one that contains both elements. If your lab provides a specific tuple, replace `x` with it and the output will change accordingly (for example, `False` for any element that isn't in it).
