@@ -39,4 +39,3 @@ Pyhon
 ## Result
 Successfully wrote a Python program that accepts a string and removes the character at the given index. For the string `Python` and index 2, the character `'t'` is removed and the output is `Pyhon`.
 
-**Note:** Indexing starts at 0. If the index is outside the string's range, no character is removed and the original string is printed unchanged.
